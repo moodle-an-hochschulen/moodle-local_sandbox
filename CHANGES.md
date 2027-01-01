@@ -4,6 +4,10 @@ moodle-local_sandbox
 Changes
 -------
 
+### Unreleased
+
+* 2027-01-01 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.2-r3
 
 * 2026-11-14 - Improvement: Send the notifications to the admins through the Message API with the new 'Sandbox course restore notifications' message provider instead of sending them directly by email, so that the recipients can route or mute them in their notification preferences.
