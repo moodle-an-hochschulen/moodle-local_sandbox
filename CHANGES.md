@@ -4,6 +4,10 @@ moodle-local_sandbox
 Changes
 -------
 
+### Unreleased
+
+* 2027-01-01 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.3-r3
 
 * 2026-11-14 - Bugfix: Always delete the existing course synchronously before it is recreated, even if asynchronous course deletion is enabled on the site, as the existing course would otherwise only be marked for deletion and would still exist next to the recreated course with the same shortname.
